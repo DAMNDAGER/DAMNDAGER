@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm DAGER 👋
 
-<!--
-**DAMNDAGER/DAMNDAGER** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student interested in Artificial Intelligence, Robotics and Embodied Intelligence.
 
-Here are some ideas to get you started:
+I enjoy exploring intelligent systems and building practical tools with the help of AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+
+- Artificial Intelligence
+- Embodied Intelligence
+- Robotics
+
+## Featured Project
+
+### Image2 Studio
+
+A local image workspace for Codex.
+
+Image2 Studio connects Codex, local tools, and user-configured image APIs into one workflow.
+
+Built with AI-assisted development using Codex.
+
+Repository:
+https://github.com/DAMNDAGER/Image2-Studio
+
+## Programming
+
+C++ · Python · AI-assisted Development
+
+---
+
+Keep improving.
+无限进步。
