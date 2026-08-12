@@ -30,4 +30,3 @@ C++ · Python · AI-assisted Development
 ---
 
 Keep improving.
-无限进步。
