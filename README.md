@@ -1,28 +1,23 @@
-# Hi, I'm DAGER 👋
+# Hi, I'm DAGER
 
-Computer Science student interested in Artificial Intelligence, Robotics and Embodied Intelligence.
+Computer Science student interested in Artificial Intelligence, Embodied Intelligence, and Robotics.
 
-I enjoy exploring intelligent systems and building practical tools with the help of AI.
+I enjoy exploring intelligent systems and building practical tools with AI-assisted workflows.
 
-## Interests
+## Projects
 
-- Artificial Intelligence
-- Embodied Intelligence
-- Robotics
-
-## Featured Project
-
-### GemOrbit
+### [GemOrbit](https://github.com/DAMNDAGER/GemOrbit) *(Active)*
 
 A lightweight, zero-GMS Android dual-WebView client for Google Gemini and Antigravity — no system Google account required.
 
-GemOrbit combines elastic dual-WebView switching, low-data background task alerts without FCM, and a zero-leak VPN kill-switch in one isolated session.
+Combines elastic dual-WebView switching, low-data background task alerts without FCM, and a zero-leak VPN kill-switch in one isolated session.
 
-Repository: [https://github.com/DAMNDAGER/GemOrbit](https://github.com/DAMNDAGER/GemOrbit)
+**Other Projects**
+- **[CodexStudio](https://github.com/DAMNDAGER/CodexStudio)** — A local AI API management workspace unifying API providers, model configuration, and protocol compatibility.
 
-## Programming
+## Languages & Workflow
 
-C++ · Python · AI-assisted Development
+C++ · Python · Java (Android) · AI-assisted Development
 
 ---
 
