@@ -12,15 +12,13 @@ I enjoy exploring intelligent systems and building practical tools with the help
 
 ## Featured Project
 
-### CodexStudio
+### GemOrbit
 
-A local AI API management workspace for Codex.
+A lightweight, zero-GMS Android dual-WebView client for Google Gemini and Antigravity — no system Google account required.
 
-CodexStudio connects API providers, model configuration, and protocol compatibility into one unified workflow.
+GemOrbit combines elastic dual-WebView switching, low-data background task alerts without FCM, and a zero-leak VPN kill-switch in one isolated session.
 
-Built with AI-assisted development using Codex&&Gemini.
-
-Repository: [https://github.com/DAMNDAGER/CodexStudio](https://github.com/DAMNDAGER/CodexStudio)
+Repository: [https://github.com/DAMNDAGER/GemOrbit](https://github.com/DAMNDAGER/GemOrbit)
 
 ## Programming
 
